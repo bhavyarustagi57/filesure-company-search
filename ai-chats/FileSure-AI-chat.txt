@@ -1,0 +1,238 @@
+FileSure company search | ChatGPT / Codex
+Scope: FileSure project brief through the request to publish this transcript.
+Manually copied from the visible conversation, not a native account export.
+Speaker labels and separators added. Earlier unrelated conversation, tool calls,
+tool output and system events are outside this transcript.
+
+--- User ---
+
+[Skip to content](https://careers.filesure.in/project#main)
+
+[FileSure**Careers**](https://careers.filesure.in/) ([image](https://careers.filesure.in/public/logo-dark.png))[About FileSure](https://www.filesure.in/about)[filesure.in](https://www.filesure.in/)
+
+**Take-home project**
+
+
+
+**Company search**
+
+**Send it bySaturday, 26 December at 11:59 pm India time2 days left**
+
+**What to send**
+
+1. **Live page**
+2. **GitHub repository**
+3. **AI chats**
+4. **Video**
+
+[**Send my project**](https://careers.filesure.in/project/send)
+
+Questions? Reply to the project email and our team will help.
+
+[**1The project**](https://careers.filesure.in/project)[2Send your work](https://careers.filesure.in/project/send)**
+
+# Company search
+
+Thank you for applying to FileSure. This is your take-home project: one task, about 3 hours.
+
+FileSure (filesure.in) holds the official records of every Indian company and LLP: master data, directors, financials, filings and the original MCA documents. A small team builds it with the best AI tools available.
+
+**Use AI. We expect it.** Claude, ChatGPT, Cursor, Copilot, anything you like. We are not testing whether you can work without AI. We are testing how well you work with it: how you prompt it, how you check it, and what you make with it.
+
+There is one task. It takes about 3 hours. Send everything from the [Send your work](https://careers.filesure.in/project/send) tab by **Saturday, 26 December at 11:59 pm India time**.
+
+## The task: build a company search
+
+People rarely type a company’s name the way it’s registered. Build a search page over our list of 600 made-up companies that finds the right one anyway. It should:
+
+- Find companies by name, old name or company number, even with a spelling mistake
+- Show enough to tell two similar companies apart
+- Filter by state and status
+- Make it clear when nothing matches, and what to try next
+
+[**Download the company list (CSV)**](https://careers.filesure.in/public/data/companies.csv)
+
+
+
+Then put the page online on any free host (GitHub Pages, Vercel, Netlify, …).
+
+
+
+**Design counts as much as the code.** Design it as if it were going live on filesure.in tomorrow, for CAs, lawyers and business owners. We will judge:
+
+- How clear and pleasant it is to use, the first time, with no instructions
+- Layout, typography, spacing and colour
+- How it looks and works on a phone as well as on a laptop
+- What it shows when the input is empty, wrong, or very long
+
+## What to send
+
+1. **Live link to the page.** It must open for anyone, without signing in.
+2. **Code repository.** A public GitHub link, with all your code pushed.
+3. **Your full AI chats.** Every conversation you had with AI for this task, unedited. We read them to see how you prompt. For Claude.ai or ChatGPT, share links to the chats. For Claude Code, Cursor or another editor, export the chat history, put the files in your repository and link to that folder.
+4. **A video, 10 minutes or less,** with your screen, face and voice. Show the page working, explain one design decision you are proud of, walk through the code, and show at least one place the AI got something wrong and how you caught it.
+
+**Without the AI chats and the video, the project is not reviewed.**
+
+## The next round: live, with your AI tools
+
+If we shortlist you, we meet for 30 minutes on a video call. You share your screen, and we ask you to change something in your own page, live, using whatever AI tools you like, while you talk us through it.
+
+## What we look at
+
+- **Does it work?** We’ll search for misspelt names, old names and near-twins.
+- **Is it well designed?** Would a first-time visitor understand it and enjoy it?
+- **How do you prompt?** Clear asks, good context, steering the AI when it goes wrong, not just accepting its first answer.
+- **Do you understand what you built?** Can you explain it simply?
+
+[**Send my project**](https://careers.filesure.in/project/send)
+
+[FileSure](https://careers.filesure.in/public/logo-dark.png)
+
+Instant access to business intelligence
+
+## Careers
+
+- [Open positions](https://careers.filesure.in/#jobs)
+- [Why FileSure](https://careers.filesure.in/#why)
+- [Write to us](mailto:careers@filesure.in)
+
+## FileSure
+
+- [filesure.in](https://www.filesure.in/)
+- [About](https://www.filesure.in/about)
+- [Meet our team](https://www.filesure.in/team)
+
+## Legal
+
+- [Hiring privacy](https://careers.filesure.in/privacy)
+- [Terms](https://www.filesure.in/terms-and-conditions)
+
+© 2026 **FileSure India Private Limited.** All rights reserved.CIN: U62013MH2023PTC411571 Yeah, so like this is now the other project which I am sending you. I'll be sending you all the things which are needed firstly. And you have to make me qualify for this round as well. Like I want to get shortlisted for another round and you have to think like a senior software developer and perform the necessary actions wherever required. I also have codex if you want that. You can use that for this project. And if you need anything else, I can help you with that also
+
+--- Assistant ---
+
+I’ll check the CSV and FileSure’s design first, then build and test the search against the actual records. One submission detail matters early. This chat includes your previous assignment and personal information, so I’ll keep that material out of the public repository.
+
+--- Assistant ---
+
+The CSV has 600 unique company numbers but only 424 distinct current names. I’ll keep identical names separate and show the number, state, incorporation date and status together. Please connect GitHub so I can push the public repository. I’ll continue building while that’s pending.
+
+--- Assistant ---
+
+I caught a ranking issue in the first test. Searching “Manthan” put Everline Agro first because its former name also starts with Manthan. I’ll give current names priority when the match quality is equal, while keeping exact former-name matches ahead of weaker current-name matches. This is a concrete example for your video.
+
+--- Assistant ---
+
+GitHub shows as connected. I’ll use the browser for repository creation because that action isn’t available through the connection here. For the page, I’m using FileSure’s lavender palette and Geist typeface, with local search so typing doesn’t send queries to a server.
+
+--- Assistant ---
+
+All nine tests passed, including a check that every one of the 600 CINs ranks its own record first. At 320 pixels wide, I found the filter labels were getting cut off and the skyline competed with the text. I’ve adjusted both and will check the smaller layout again.
+
+--- Assistant ---
+
+The [live search page](https://company-search-br57.mildscarf257.chatgpt.site) is public, and the source ZIP is ready. GitHub’s repository creation page is asking for a separate browser sign-in. I’ll check the available sign-in options and verify the deployed page.
+
+--- Assistant ---
+
+Google is verifying the GitHub sign-in. On your **Galaxy S25 FE**, tap **Yes** and select **24** if this is the sign-in you just initiated. Let me know when you’ve approved it.
+
+--- User ---
+
+approved
+
+--- Assistant ---
+
+Google approved the sign-in. GitHub separately emailed a device verification code. Please enter it in the secure form that follows, not in chat.
+
+--- Assistant ---
+
+The [public GitHub repository](https://github.com/bhavyarustagi57/filesure-company-search) is created. I’m uploading the source, original CSV, tests and README, then I’ll verify the published files against the version I tested. I’ve also prepared a short walkthrough guide using the ranking issue we found.
+
+--- Assistant ---
+
+GitHub allowed the connection to read the new repository but rejected its write request. I’ll use the signed-in GitHub upload page instead. I’ve adjusted the repository’s file paths for a flat upload and rerun all nine tests successfully.
+
+--- Assistant ---
+
+Bhavya, **your FileSure project is built, deployed and published on GitHub.** I've verified that the live page loads all 600 companies and the repository is public.
+
+## 1. Your submission links
+
+| Deliverable | Link | Status |
+|---|---|---|
+| Live application | [Open Company Search](https://company-search-br57.mildscarf257.chatgpt.site) | ✅ Live |
+| GitHub repository | [View source code](https://github.com/bhavyarustagi57/filesure-company-search) | ✅ Public |
+| AI conversations | Full unedited chat required | Pending |
+| Walkthrough video | Record with face, screen and voice | Pending |
+
+## 2. What I've implemented
+
+- FileSure-inspired branding, typography and custom skyline illustration.
+- Search across all 600 supplied company records.
+- Spelling mistake and adjacent-letter correction.
+- Current and former company name matching.
+- Full and partial CIN search.
+- State and status filters.
+- Company comparison through incorporation dates and unique identifiers.
+- Saved companies, sorting and pagination.
+- Responsive mobile layouts.
+- Helpful empty states and input validation.
+- **Nine passing automated tests.**
+
+## 3. Try these searches yourself
+
+| Search | What it demonstrates |
+|---|---|
+| `Manthan Logsitics` | Spelling correction |
+| `Evrline Foods` | Misspelled former company name |
+| `Aarohan Agro Pvt Ltd` | Abbreviation handling |
+| `U63241UP2023PTC100009` | Incorrect company number |
+| `zzzzzzzz` | No-results experience |
+
+**The strongest demonstration:** Search `Manthan Logsitics`, select Telangana and Active. Two companies have identical registered names, states and statuses. Their CINs and incorporation dates allow reviewers to distinguish them.
+
+## 4. Your video preparation
+
+I've prepared a walkthrough guide covering the demonstration, code explanation and an actual AI-generated ranking mistake discovered during testing.
+
+[FileSure-walkthrough.md](sandbox:/mnt/data/FileSure-walkthrough.md)
+
+[FileSure-search.zip](sandbox:/mnt/data/FileSure-search.zip)
+
+The guide uses the ZIP's folder structure. On GitHub, the corresponding source files are directly in the repository root.
+
+## 5. Important — AI chat submission
+
+FileSure explicitly requires complete, unedited AI conversations. This conversation also contains your previous Ajaia assignment and personal information.
+
+**Do not publicly share this entire conversation without reviewing what it exposes.** Ask FileSure whether they will accept a complete, unedited task-specific transcript if the shared link includes unrelated private material.
+
+I haven't published your private conversations or submitted the assessment.
+
+The engineering portion is complete. Your remaining priorities are recording the video, arranging the required AI chat submission and understanding the code before the live interview.
+
+--- User ---
+
+give me link for ai chat
+
+--- Assistant ---
+
+I’ll check how to create a share link and whether it can include just the FileSure portion of this chat.
+
+--- Assistant ---
+
+I can't generate the shared conversation link directly. You can create it in a few seconds:
+
+1. Click **Share** in the top-right corner of this ChatGPT conversation.
+2. Select **Create link** or **Copy link**.
+3. Paste that link into FileSure's **AI Chats** submission field.
+
+**Important:** This conversation also contains your previous Ajaia assignment. Sharing the entire chat may expose that information. Review the preview before sharing. genui{"citation":{"ref":"turn349919688search0"}}
+
+FileSure requires the full, unedited AI conversation, so sharing only my final response would be insufficient.
+
+--- User ---
+
+can you export just the FileSure part of this chat unedited and upload it to my GitHub repo so I can submit that link?
