@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Company search · FileSure</title>
+    <meta
+      name="description"
+      content="Find a company by its current name, former name or CIN in the 600-record FileSure demo directory."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23864d94'/%3E%3Ctext x='7' y='25' font-size='26' fill='white'%3EF%3C/text%3E%3C/svg%3E"
+    />
+    <link
+      rel="preload"
+      href="geist.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.mjs"></script>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+      <symbol id="search" viewBox="0 0 24 24">
+        <circle cx="10.7" cy="10.7" r="7.5" />
+        <path d="m16.5 16.5 5 5" />
+      </symbol>
+      <symbol id="bookmark" viewBox="0 0 24 24">
+        <path d="M6 3h12q1 0 1 1v17l-7-5-7 5V4q0-1 1-1Z" />
+      </symbol>
+      <symbol id="help" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5" />
+        <path d="M9 9a3 3 0 1 1 5 2q-2 1-2 3m0 3h.01" />
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M6 18 18 6" />
+      </symbol>
+      <symbol id="pin" viewBox="0 0 24 24">
+        <path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 1 1 16 0Z" />
+        <circle cx="12" cy="10" r="2.5" />
+      </symbol>
+      <symbol id="status" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <circle cx="12" cy="12" r="3" fill="currentColor" />
+      </symbol>
+      <symbol id="sort" viewBox="0 0 24 24">
+        <path d="M7 20V4L3 8m4-4 4 4m6-4v16l4-4m-4 4-4-4" />
+      </symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+      <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" /></symbol>
+      <symbol id="office" viewBox="0 0 24 24">
+        <path
+          d="M2 21h20M4 21V4q0-1 1-1h9v18m0-13h5q1 0 1 1v12M7.5 7h.1M11 7h.1M7.5 11h.1M11 11h.1M7.5 15h.1M11 15h.1M17 12h.1M17 16h.1M9 21v-2"
+        />
+      </symbol>
+      <symbol id="copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="13" height="13" rx="2" />
+        <path d="M15 5V4q0-1-2-1H5q-2 0-2 2v9q0 1 2 1" />
+      </symbol>
+    </svg>
+    <header>
+      <div class="wrap bar">
+        <img src="logo.png" alt="FileSure" width="137" /><span
+          class="grow"
+        ></span>
+        <button id="tips">
+          <svg><use href="#help" /></svg>Search tips</button
+        ><i></i>
+        <button id="saved" aria-pressed="false">
+          <svg><use href="#bookmark" /></svg>Saved <b id="count">0</b>
+        </button>
+      </div>
+    </header>
+    <main>
+      <div class="hero">
+        <div class="wrap">
+          <h1>Company search</h1>
+          <p>Find an Indian company by its current name, former name or CIN.</p>
+          <form role="search">
+            <svg><use href="#search" /></svg
+            ><input
+              type="text"
+              id="q"
+              placeholder="Enter company name or CIN"
+              aria-label="Company name, former name or CIN"
+              autocomplete="off"
+              spellcheck="false"
+              enterkeyhint="search"
+            /><button type="button" id="clear" aria-label="Clear search" hidden>
+              <svg><use href="#close" /></svg></button
+            ><button class="primary" type="submit">Search</button>
+          </form>
+          <div class="examples">
+            Try <button>Manthan Logistics</button><span>·</span
+            ><button>Everline Foods</button><span>·</span
+            ><button>U63241UP2023PTC100000</button>
+          </div>
+        </div>
+      </div>
+      <section class="wrap" aria-label="Results">
+        <div class="controls">
+          <h2 id="summary" tabindex="-1" role="status">Loading companies…</h2>
+          <button id="reset" hidden>Reset all</button>
+          <div class="filters">
+            <label
+              ><svg><use href="#pin" /></svg
+              ><select id="state" aria-label="State">
+                <option value="">All states</option></select
+              ><svg><use href="#down" /></svg
+            ></label>
+            <label
+              ><svg><use href="#status" /></svg
+              ><select id="condition" aria-label="Status">
+                <option value="">All statuses</option></select
+              ><svg><use href="#down" /></svg
+            ></label>
+            <label
+              ><svg><use href="#sort" /></svg
+              ><select id="order" aria-label="Sort by">
+                <option value="best">Relevance</option>
+                <option value="az">Name A–Z</option>
+                <option value="new">Newest first</option>
+                <option value="old">Oldest first</option></select
+              ><svg><use href="#down" /></svg
+            ></label>
+          </div>
+        </div>
+        <div id="results"></div>
+        <noscript>Enable JavaScript to search the directory.</noscript>
+        <nav id="pages" aria-label="Result pages"></nav>
+      </section>
+    </main>
+    <footer class="wrap">
+      Demo directory · 600 fictional companies · No official company records
+    </footer>
+    <dialog aria-labelledby="heading">
+      <button id="dismiss" aria-label="Close">
+        <svg><use href="#close" /></svg>
+      </button>
+      <div id="panel"></div>
+    </dialog>
+    <div class="toast" role="status" hidden></div>
+  </body>
+</html>
