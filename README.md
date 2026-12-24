@@ -44,3 +44,4 @@ An early ranking sorted equally strong prefixes alphabetically by current name. 
 ## Credits
 
 The dataset and [FileSure logo](https://careers.filesure.in/public/logo-dark.png) are supplied by FileSure for this assessment. The page uses the lavender palette from the careers site and Geist, bundled with its SIL Open Font License in OFL.txt. The illustrated skyline is an original SVG. This is a candidate demo using fictional records.
+Run the automated tests using node --test search.test.mjs.
